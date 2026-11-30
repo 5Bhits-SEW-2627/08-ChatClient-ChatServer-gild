@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj": {}
+    "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\08-ChatClient-ChatServer-gild\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj": {}
   },
   "projects": {
-    "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj": {
+    "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\08-ChatClient-ChatServer-gild\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj",
+        "projectUniqueName": "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\08-ChatClient-ChatServer-gild\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj",
         "projectName": "Server.cs",
-        "projectPath": "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj",
+        "projectPath": "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\08-ChatClient-ChatServer-gild\\Socketserver 1\\Socketserver\\Server.cs\\Server.cs.csproj",
         "packagesPath": "C:\\Users\\davdi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\Socketserver 1\\Socketserver\\Server.cs\\obj\\",
+        "outputPath": "C:\\Users\\davdi\\Desktop\\Schule\\5BHITS\\SEW\\08-ChatClient-ChatServer-gild\\Socketserver 1\\Socketserver\\Server.cs\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\davdi\\AppData\\Roaming\\NuGet\\NuGet.Config"
