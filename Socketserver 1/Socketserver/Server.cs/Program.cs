@@ -44,7 +44,7 @@ class Program
         new Thread(() =>
         {
             while (Console.ReadLine() is string line)
-                if (line.Trim() != "") Broadcast($"[{name}]: {line}", null);
+                if (line.Trim() != "") Broadcast(ChatMessageFormatter.Format(name, line), null);
         }).Start();
 
         // Hauptschleife: auf Clients warten, jeder bekommt einen eigenen Thread
@@ -142,7 +142,7 @@ class Program
 
         // Hauptthread: Eingaben an den Server senden
         while (Console.ReadLine() is string line)
-            if (line.Trim() != "") writer.WriteLine($"[{name}]: {line}");
+            if (line.Trim() != "") writer.WriteLine(ChatMessageFormatter.Format(name, line));
     }
 
     // ===================== Hilfsmethoden =====================
